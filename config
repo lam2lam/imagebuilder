@@ -1,9 +1,10 @@
+profile=asus_tuf-ax6000
 
 image=mediatek-filogic
 
 openwrt_version=24.10.5
 
-packages=block-mount 
+packages=block-mount luci xray-core xray-geodata ddns-scripts
 
 disabled_services=
 
