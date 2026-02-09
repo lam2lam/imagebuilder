@@ -25,9 +25,9 @@ jobs:
           find .
           cat config
           cat config >> $GITHUB_ENV
-       
+     
       - name: Build openwrt image
-        uses: izer-xyz/openwrt-imagebuilder-action@v5
+        uses: izer-xyz/openwrt-imagebuilder-action@v7
         with:
           image: ${{ env.image }}
           profile: ${{ env.profile }}
